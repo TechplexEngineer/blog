@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>FRC on Techplex Labs</title>
+		<link>http://localhost:1313/tags/frc/</link>
+		<description>Recent content in FRC on Techplex Labs</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 11:27:05 -0500</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/frc/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Practice Like We Play: Getting Ready for FRC Kickoff</title>
+				<link>http://localhost:1313/posts/practice-like-we-play-frc-kickoff/</link>
+				<pubDate>Fri, 18 Dec 2026 11:27:05 -0500</pubDate>
+				<guid>http://localhost:1313/posts/practice-like-we-play-frc-kickoff/</guid>
+				<description>&lt;p&gt;Kickoff is just around the corner! When we come back from the holiday break, we&amp;rsquo;ll be diving into a brand-new FIRST Robotics Competition game.&lt;/p&gt;&#xA;&lt;p&gt;One of the ways we prepare our new team members for that experience is with a mock kickoff. We watch a game animation, discuss the game, and practice the process we&amp;rsquo;ll use when the real kickoff arrives.&lt;/p&gt;&#xA;&lt;p&gt;The idea is simple: practice like we play.&lt;/p&gt;&#xA;&lt;p&gt;This year, we&amp;rsquo;re trying something new by dividing the team into three groups, each with a different objective.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Building More Than Robots: Our 2027 FRC Preseason</title>
+				<link>http://localhost:1313/posts/building-more-than-robots-2027-frc-preseason/</link>
+				<pubDate>Fri, 18 Dec 2026 08:14:51 -0500</pubDate>
+				<guid>http://localhost:1313/posts/building-more-than-robots-2027-frc-preseason/</guid>
+				<description>&lt;p&gt;It&amp;rsquo;s been a busy preseason for Team 4909! Our students have been hard at work getting two test chassis up and running, with vision-based localization, LEDs for robot status signaling, and new MK5n swerve modules.&lt;/p&gt;&#xA;&lt;p&gt;One of the things we&amp;rsquo;ve been focusing on this preseason, though, is building the team as much as building the robots.&lt;/p&gt;&#xA;&lt;h2 id=&#34;building-the-team&#34;&gt;Building the team&lt;/h2&gt;&#xA;&lt;p&gt;During the preseason, we meet once a week. We start each meeting with a team-building activity to give students a chance to work together outside of their normal robot projects.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>OnShape &amp; MKCad</title>
+				<link>http://localhost:1313/posts/onshape-mkcad/</link>
+				<pubDate>Sat, 06 Feb 2021 14:52:16 -0500</pubDate>
+				<guid>http://localhost:1313/posts/onshape-mkcad/</guid>
+				<description>&lt;p&gt;If you are an OnShape user and an FRC team, you&amp;rsquo;ve probably heard of MKCad, which is a &lt;a href=&#34;https://www.chiefdelphi.com/t/pic-introducing-mkcad-the-onshape-frc-parts-library/161295&#34;&gt;user created FRC parts library&lt;/a&gt; by the Team 1836: The Milkenknights.&lt;/p&gt;&#xA;&lt;p&gt;Here are some tricks to help folks make the most out of MKCad:&#xA;&lt;div class=&#34;toc&#34;&gt;&#xA;  &lt;nav id=&#34;TableOfContents&#34;&gt;&#xA;  &lt;ul&gt;&#xA;    &lt;li&gt;&lt;a href=&#34;#easy-way-to-find-official-mkcad-documents&#34;&gt;Easy way to find Official MKCad documents&lt;/a&gt;&#xA;      &lt;ul&gt;&#xA;        &lt;li&gt;&lt;a href=&#34;#using-the-newly-created-mkcad-label&#34;&gt;Using the newly created MKCAD label&lt;/a&gt;&lt;/li&gt;&#xA;      &lt;/ul&gt;&#xA;    &lt;/li&gt;&#xA;    &lt;li&gt;&lt;a href=&#34;#inserting-from-mkcad-without-reassembling&#34;&gt;Inserting from MKCad without reassembling&lt;/a&gt;&lt;/li&gt;&#xA;  &lt;/ul&gt;&#xA;&lt;/nav&gt;&#xA;&lt;/div&gt;&lt;/p&gt;&#xA;&lt;p&gt;One common annoyance is when adding parts from MKCAD avoid all the copies. It can be quite cumbersome to scroll through all the copies and &amp;ldquo;junk&amp;rdquo; docs.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Onshape Featurescript FRC</title>
+				<link>http://localhost:1313/posts/onshape-featurescript-frc/</link>
+				<pubDate>Sat, 06 Feb 2021 10:44:31 -0500</pubDate>
+				<guid>http://localhost:1313/posts/onshape-featurescript-frc/</guid>
+				<description>&lt;p&gt;Quick list of handy featurescripts for Onshape:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://cad.onshape.com/documents/18b35cfcf2c6cf5668830f90/w/15216769574e8a81c923173f/e/5a93de3b70e102d2a2612a27&#34;&gt;Custom Length Extrusion by FRC 1745&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://cad.onshape.com/documents/573f7d70e4b0fddafb52148c/w/4961b38c53d5c7dc1d801e40/e/2dc22a6a95896a5243812d07&#34;&gt;Lighten&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://cad.onshape.com/documents/57886eace4b0e425c1ef548a/w/54f180f432defb41a8fddb17/e/c65e445e89ee373617edc394&#34;&gt;Belt&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://cad.onshape.com/documents/e15c2c668d138f01242d0c80/v/e7d9930924641419bec2eabd/e/bd6831589391741e327fec75&#34;&gt;Beams&lt;/a&gt; - &lt;a href=&#34;https://learn.onshape.com/learn/article/getting-started-with-beams&#34;&gt;Getting started with beams&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://cad.onshape.com/documents/443e443bb2a37736743bf314/w/6539c7379d36307a6a2cc01d/e/333b812d1198192edc1eea09&#34;&gt;Part Number Featurescript&lt;/a&gt; - &lt;a href=&#34;https://www.chiefdelphi.com/t/automated-part-number-featurescript/385163/6&#34;&gt;CD Thread&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

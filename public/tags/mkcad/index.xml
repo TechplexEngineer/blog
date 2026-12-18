@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>MKCad on Techplex Labs</title>
+		<link>http://localhost:1313/tags/mkcad/</link>
+		<description>Recent content in MKCad on Techplex Labs</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 06 Feb 2021 14:52:16 -0500</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/mkcad/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>OnShape &amp; MKCad</title>
+				<link>http://localhost:1313/posts/onshape-mkcad/</link>
+				<pubDate>Sat, 06 Feb 2021 14:52:16 -0500</pubDate>
+				<guid>http://localhost:1313/posts/onshape-mkcad/</guid>
+				<description>&lt;p&gt;If you are an OnShape user and an FRC team, you&amp;rsquo;ve probably heard of MKCad, which is a &lt;a href=&#34;https://www.chiefdelphi.com/t/pic-introducing-mkcad-the-onshape-frc-parts-library/161295&#34;&gt;user created FRC parts library&lt;/a&gt; by the Team 1836: The Milkenknights.&lt;/p&gt;&#xA;&lt;p&gt;Here are some tricks to help folks make the most out of MKCad:&#xA;&lt;div class=&#34;toc&#34;&gt;&#xA;  &lt;nav id=&#34;TableOfContents&#34;&gt;&#xA;  &lt;ul&gt;&#xA;    &lt;li&gt;&lt;a href=&#34;#easy-way-to-find-official-mkcad-documents&#34;&gt;Easy way to find Official MKCad documents&lt;/a&gt;&#xA;      &lt;ul&gt;&#xA;        &lt;li&gt;&lt;a href=&#34;#using-the-newly-created-mkcad-label&#34;&gt;Using the newly created MKCAD label&lt;/a&gt;&lt;/li&gt;&#xA;      &lt;/ul&gt;&#xA;    &lt;/li&gt;&#xA;    &lt;li&gt;&lt;a href=&#34;#inserting-from-mkcad-without-reassembling&#34;&gt;Inserting from MKCad without reassembling&lt;/a&gt;&lt;/li&gt;&#xA;  &lt;/ul&gt;&#xA;&lt;/nav&gt;&#xA;&lt;/div&gt;&lt;/p&gt;&#xA;&lt;p&gt;One common annoyance is when adding parts from MKCAD avoid all the copies. It can be quite cumbersome to scroll through all the copies and &amp;ldquo;junk&amp;rdquo; docs.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

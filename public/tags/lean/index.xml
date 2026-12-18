@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Lean on Techplex Labs</title>
+		<link>http://localhost:1313/tags/lean/</link>
+		<description>Recent content in Lean on Techplex Labs</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 18 Dec 2026 08:14:51 -0500</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/lean/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Building More Than Robots: Our 2027 FRC Preseason</title>
+				<link>http://localhost:1313/posts/building-more-than-robots-2027-frc-preseason/</link>
+				<pubDate>Fri, 18 Dec 2026 08:14:51 -0500</pubDate>
+				<guid>http://localhost:1313/posts/building-more-than-robots-2027-frc-preseason/</guid>
+				<description>&lt;p&gt;It&amp;rsquo;s been a busy preseason for Team 4909! Our students have been hard at work getting two test chassis up and running, with vision-based localization, LEDs for robot status signaling, and new MK5n swerve modules.&lt;/p&gt;&#xA;&lt;p&gt;One of the things we&amp;rsquo;ve been focusing on this preseason, though, is building the team as much as building the robots.&lt;/p&gt;&#xA;&lt;h2 id=&#34;building-the-team&#34;&gt;Building the team&lt;/h2&gt;&#xA;&lt;p&gt;During the preseason, we meet once a week. We start each meeting with a team-building activity to give students a chance to work together outside of their normal robot projects.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
