@@ -1,8 +1,10 @@
 baseURL = "https://techplexlabs.com/"
-languageCode = "en-us"
+locale = "en-US"
 title = "Techplex Labs"
 
-theme = "hyde-hyde"
+[module]
+  [[module.imports]]
+    path = "github.com/adityatelange/hugo-PaperMod"
 
 [taxonomies]
   category = "categories"
@@ -28,36 +30,23 @@ theme = "hyde-hyde"
 ## Site Settings
 [params]
     author = "Blake"
-    # title = "Title"
     description = "Lets make something!"
-    logoimage = "/img/TPL Logo.svg"
-    dateformat = "Jan 2, 2006"
+    DateFormat = "Jan 2, 2006"
+    defaultTheme = "auto"
+    ShowReadingTime = true
+    ShowPostNavLinks = true
+    ShowBreadCrumbs = true
+    ShowCodeCopyButtons = true
+    ShowWordCount = true
+    UseHugoToc = true
+    disableSpecial1stPost = true
 
-    # sidebar, copyright & license
-    #logoimage = "/img/hugo.png"
-    copyright = "Blake"
-    # since = 2019
-    license = "CC BY-SA 4.0"
-    licenseURL = "https://creativecommons.org/licenses/by-sa/4.0"
-    # showBuiltWith = true
-
-    # https://highlightjs.org
-    highlightjs = false
-    highlightjsstyle = "monokai-sublime"
-    
-    # please choose either GraphComment or Disqus or Utterances
-    #GraphCommentId = "..."
-    #UtterancesRepo = "..." # https://utteranc.es/
-    #UtterancesIssueTerm = "..." # pathname, url, title, og:title
-    #UtterancesTheme = "..." # github-light or github-dark
-
-    # Table of contents
-    # toc = none, "hugo", or "tocbot"
-
-[params.social]
-	github = "TechplexEngineer"
-	# twitter = "TechplexEng"
-	linkedin = "blakebourque"
+    [[params.socialIcons]]
+      name = "github"
+      url = "https://github.com/TechplexEngineer"
+    [[params.socialIcons]]
+      name = "linkedin"
+      url = "https://www.linkedin.com/in/blakebourque"
 
 [markup.highlight]
   lineNos = true

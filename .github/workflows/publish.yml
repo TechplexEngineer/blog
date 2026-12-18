@@ -20,8 +20,6 @@ jobs:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
       - name: Checkout Repo
         uses: actions/checkout@v2
-        with:
-          submodules: true
       # Builds the site with hugo, and comits result to gh-pages branch
       - name: Publish Site
         uses: chabad360/hugo-gh-pages@v2
