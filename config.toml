@@ -10,12 +10,20 @@ title = "Techplex Labs"
   category = "categories"
   tag = "tags"
 
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
 ## Main Menu
 [[menu.main]]
     name = "Posts"
     weight = 100
     identifier = "posts"
     url = "/posts/"
+[[menu.main]]
+    name = "Search"
+    weight = 200
+    identifier = "search"
+    url = "/search/"
 # [[menu.main]]
 #     name = "Portfolio"
 #     identifier = "portfolio"
@@ -40,6 +48,12 @@ title = "Techplex Labs"
     ShowWordCount = true
     UseHugoToc = true
     disableSpecial1stPost = true
+    mainSections = ["posts"]
+
+    [params.label]
+      text = "Techplex Labs"
+      icon = "/img/TPL Logo.svg"
+      iconHeight = 35
 
     [[params.socialIcons]]
       name = "github"
